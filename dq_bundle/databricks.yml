@@ -1,0 +1,26 @@
+bundle:
+  name: adaptive_dq_remediation
+
+variables:
+  catalog:
+    description: Unity Catalog catalog used by the whole project
+    default: dq_platform          # Free Edition users: usually "workspace"
+  entity:
+    description: Dataset name; used for the landing folder, bronze/silver table names
+    default: mifrs_tran
+  csv_delimiter:
+    description: Delimiter of the landed CSV files
+    default: ";"
+  notify_email:
+    description: Gets Databricks job-failure emails
+    default: you@example.com
+
+include:
+  - resources/*.yml
+
+targets:
+  dev:
+    default: true
+    # No "mode: development" on purpose: development mode pauses all triggers.
+    workspace:
+      host: https://<your-workspace-url>      # e.g. https://dbc-xxxx.cloud.databricks.com

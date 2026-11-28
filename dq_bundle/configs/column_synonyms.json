@@ -1,0 +1,42 @@
+{
+  "YA_MORGSI_Organization view": [
+    "ya_morgsi_organization_view"
+  ],
+  "YA_MCONSU_ECON cons unit": [
+    "ya_mconsu_econ_cons_unit"
+  ],
+  "YA_MEPFAN_Organization view": [
+    "ya_mepfan_organization_view"
+  ],
+  "YA_MEPFAN__YA_MKNZGK_Ges_REPLACE_ME": [],
+  "PH05_year": [],
+  "PH06_mandate_name": [],
+  "PH07_portfolio_name": [],
+  "PH08_optional": [],
+  "PH09_small_number": [],
+  "PH10_big_number": [],
+  "PH11_code": [],
+  "PH12_optional": [],
+  "PH13_optional": [],
+  "PH14_security_id": [],
+  "PH15_rating": [],
+  "PH16_optional": [],
+  "PH17_small_number": [],
+  "PH18_status": [],
+  "PH19_optional": [],
+  "PH20_short_code": [],
+  "PH21_optional": [],
+  "PH22_small_number": [],
+  "PH23_amount": [],
+  "PH24_amount": [],
+  "PH25_start_date": [],
+  "PH26_end_date": [],
+  "PH27_description": [],
+  "PH28_flag": [],
+  "PH29_code": [],
+  "PH30_optional": [],
+  "PH31_small_number": [],
+  "PH32_amount": [],
+  "PH33_status": [],
+  "PH34_comment": []
+}

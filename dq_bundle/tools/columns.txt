@@ -1,0 +1,39 @@
+# name ; datatype ; mandatory ; kind        (kind only drives the fake sample values)
+# Rows 1-3 are exact names read from your screenshot. Row 4 is cut off in the screenshot.
+# Rows 5-22: names are PLACEHOLDERS; datatype/kind inferred from the visible first data row.
+# Rows 23-34: extra placeholder columns so the schema has ~34 entries.
+# To use the real names: paste the full header line into tools/header_line.txt and re-run generate.py
+YA_MORGSI_Organization view;string;true;id
+YA_MCONSU_ECON cons unit;string;true;id
+YA_MEPFAN_Organization view;string;true;id
+YA_MEPFAN__YA_MKNZGK_Ges_REPLACE_ME;string;false;flag
+PH05_year;integer;true;year
+PH06_mandate_name;string;false;text
+PH07_portfolio_name;string;false;text
+PH08_optional;string;false;blank
+PH09_small_number;integer;false;smallint
+PH10_big_number;string;false;bignum
+PH11_code;string;false;code
+PH12_optional;string;false;blank
+PH13_optional;string;false;blank
+PH14_security_id;string;false;isin
+PH15_rating;string;false;rating
+PH16_optional;string;false;blank
+PH17_small_number;integer;false;smallint
+PH18_status;string;false;status
+PH19_optional;string;false;blank
+PH20_short_code;string;false;alpha4
+PH21_optional;string;false;blank
+PH22_small_number;integer;false;smallint
+PH23_amount;double;false;amount
+PH24_amount;double;false;amount
+PH25_start_date;string;false;date
+PH26_end_date;string;false;date
+PH27_description;string;false;text
+PH28_flag;string;false;flag
+PH29_code;string;false;code
+PH30_optional;string;false;blank
+PH31_small_number;integer;false;smallint
+PH32_amount;double;false;amount
+PH33_status;string;false;status
+PH34_comment;string;false;text

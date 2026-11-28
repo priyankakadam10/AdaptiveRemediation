@@ -1,0 +1,138 @@
+{
+  "YA_MORGSI_Organization view": {
+    "datatype": "string",
+    "mandatory": true
+  },
+  "YA_MCONSU_ECON cons unit": {
+    "datatype": "string",
+    "mandatory": true
+  },
+  "YA_MEPFAN_Organization view": {
+    "datatype": "string",
+    "mandatory": true
+  },
+  "YA_MEPFAN__YA_MKNZGK_Ges_REPLACE_ME": {
+    "datatype": "string",
+    "mandatory": false
+  },
+  "PH05_year": {
+    "datatype": "integer",
+    "mandatory": true
+  },
+  "PH06_mandate_name": {
+    "datatype": "string",
+    "mandatory": false
+  },
+  "PH07_portfolio_name": {
+    "datatype": "string",
+    "mandatory": false
+  },
+  "PH08_optional": {
+    "datatype": "string",
+    "mandatory": false
+  },
+  "PH09_small_number": {
+    "datatype": "integer",
+    "mandatory": false
+  },
+  "PH10_big_number": {
+    "datatype": "string",
+    "mandatory": false
+  },
+  "PH11_code": {
+    "datatype": "string",
+    "mandatory": false
+  },
+  "PH12_optional": {
+    "datatype": "string",
+    "mandatory": false
+  },
+  "PH13_optional": {
+    "datatype": "string",
+    "mandatory": false
+  },
+  "PH14_security_id": {
+    "datatype": "string",
+    "mandatory": false
+  },
+  "PH15_rating": {
+    "datatype": "string",
+    "mandatory": false
+  },
+  "PH16_optional": {
+    "datatype": "string",
+    "mandatory": false
+  },
+  "PH17_small_number": {
+    "datatype": "integer",
+    "mandatory": false
+  },
+  "PH18_status": {
+    "datatype": "string",
+    "mandatory": false
+  },
+  "PH19_optional": {
+    "datatype": "string",
+    "mandatory": false
+  },
+  "PH20_short_code": {
+    "datatype": "string",
+    "mandatory": false
+  },
+  "PH21_optional": {
+    "datatype": "string",
+    "mandatory": false
+  },
+  "PH22_small_number": {
+    "datatype": "integer",
+    "mandatory": false
+  },
+  "PH23_amount": {
+    "datatype": "double",
+    "mandatory": false
+  },
+  "PH24_amount": {
+    "datatype": "double",
+    "mandatory": false
+  },
+  "PH25_start_date": {
+    "datatype": "string",
+    "mandatory": false
+  },
+  "PH26_end_date": {
+    "datatype": "string",
+    "mandatory": false
+  },
+  "PH27_description": {
+    "datatype": "string",
+    "mandatory": false
+  },
+  "PH28_flag": {
+    "datatype": "string",
+    "mandatory": false
+  },
+  "PH29_code": {
+    "datatype": "string",
+    "mandatory": false
+  },
+  "PH30_optional": {
+    "datatype": "string",
+    "mandatory": false
+  },
+  "PH31_small_number": {
+    "datatype": "integer",
+    "mandatory": false
+  },
+  "PH32_amount": {
+    "datatype": "double",
+    "mandatory": false
+  },
+  "PH33_status": {
+    "datatype": "string",
+    "mandatory": false
+  },
+  "PH34_comment": {
+    "datatype": "string",
+    "mandatory": false
+  }
+}

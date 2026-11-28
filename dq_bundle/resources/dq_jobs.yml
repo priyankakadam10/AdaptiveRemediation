@@ -1,0 +1,86 @@
+resources:
+  jobs:
+
+    # ------------------------------------------------------------------
+    # Job 1: fires when a new file lands in the bronze landing volume.
+    #   ingest_bronze -> remediate (risk engine + lanes) -> notify
+    # ------------------------------------------------------------------
+    dq_ingest_and_remediate:
+      name: dq-ingest-and-remediate
+      max_concurrent_runs: 1
+      trigger:
+        pause_status: UNPAUSED
+        file_arrival:
+          url: /Volumes/${var.catalog}/bronze/landing/${var.entity}/
+          min_time_between_triggers_seconds: 60
+          wait_after_last_change_seconds: 30
+      email_notifications:
+        on_failure:
+          - ${var.notify_email}
+      tasks:
+        - task_key: ingest_bronze
+          notebook_task:
+            notebook_path: ../src/notebooks/10_ingest_bronze.py
+            base_parameters:
+              catalog: ${var.catalog}
+              entity: ${var.entity}
+              csv_delimiter: "${var.csv_delimiter}"
+        - task_key: remediate
+          depends_on:
+            - task_key: ingest_bronze
+          notebook_task:
+            notebook_path: ../src/notebooks/20_remediate.py
+            base_parameters:
+              catalog: ${var.catalog}
+              entity: ${var.entity}
+        - task_key: notify
+          depends_on:
+            - task_key: remediate
+          notebook_task:
+            notebook_path: ../src/notebooks/30_notify.py
+            base_parameters:
+              catalog: ${var.catalog}
+              entity: ${var.entity}
+
+    # ------------------------------------------------------------------
+    # Job 2: fires when a reviewer submits decisions (rows inserted into
+    # dq_ops.review_decisions). Applies them, learns approved column
+    # aliases, re-runs halted files, notifies.
+    # ------------------------------------------------------------------
+    dq_apply_review_decisions:
+      name: dq-apply-review-decisions
+      max_concurrent_runs: 1
+      trigger:
+        pause_status: UNPAUSED
+        table_update:
+          table_names:
+            - ${var.catalog}.dq_ops.review_decisions
+          condition: ANY_UPDATED
+          min_time_between_triggers_seconds: 60
+          wait_after_last_change_seconds: 30
+      email_notifications:
+        on_failure:
+          - ${var.notify_email}
+      tasks:
+        - task_key: apply_decisions
+          notebook_task:
+            notebook_path: ../src/notebooks/40_apply_review_decisions.py
+            base_parameters:
+              catalog: ${var.catalog}
+              entity: ${var.entity}
+        - task_key: remediate
+          depends_on:
+            - task_key: apply_decisions
+          notebook_task:
+            notebook_path: ../src/notebooks/20_remediate.py
+            base_parameters:
+              catalog: ${var.catalog}
+              entity: ${var.entity}
+        - task_key: notify
+          depends_on:
+            - task_key: remediate
+          notebook_task:
+            notebook_path: ../src/notebooks/30_notify.py
+            base_parameters:
+              catalog: ${var.catalog}
+              entity: ${var.entity}

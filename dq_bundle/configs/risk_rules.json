@@ -1,0 +1,50 @@
+{
+  "severity": {
+    "SCHEMA_ALIAS": 0.1,
+    "DUPLICATE_ROW": 0.4,
+    "NULL_OPTIONAL": 0.5,
+    "NULL_MANDATORY": 0.8,
+    "INVALID_DATATYPE": 0.9,
+    "MISSING_CRITICAL_COLUMN": 1.0
+  },
+  "business_impact": {
+    "YA_MORGSI_Organization view": 1.0,
+    "YA_MCONSU_ECON cons unit": 1.0,
+    "YA_MEPFAN_Organization view": 1.0,
+    "YA_MEPFAN__YA_MKNZGK_Ges_REPLACE_ME": 0.3,
+    "PH05_year": 0.3,
+    "PH06_mandate_name": 0.3,
+    "PH07_portfolio_name": 0.3,
+    "PH08_optional": 0.3,
+    "PH09_small_number": 0.3,
+    "PH10_big_number": 0.3,
+    "PH11_code": 0.3,
+    "PH12_optional": 0.3,
+    "PH13_optional": 0.3,
+    "PH14_security_id": 0.3,
+    "PH15_rating": 0.3,
+    "PH16_optional": 0.3,
+    "PH17_small_number": 0.3,
+    "PH18_status": 0.3,
+    "PH19_optional": 0.3,
+    "PH20_short_code": 0.3,
+    "PH21_optional": 0.3,
+    "PH22_small_number": 0.3,
+    "PH23_amount": 0.3,
+    "PH24_amount": 0.3,
+    "PH25_start_date": 0.3,
+    "PH26_end_date": 0.3,
+    "PH27_description": 0.3,
+    "PH28_flag": 0.3,
+    "PH29_code": 0.3,
+    "PH30_optional": 0.3,
+    "PH31_small_number": 0.3,
+    "PH32_amount": 0.3,
+    "PH33_status": 0.3,
+    "PH34_comment": 0.3
+  },
+  "thresholds": {
+    "auto_fix": 0.3,
+    "review": 0.7
+  }
+}
